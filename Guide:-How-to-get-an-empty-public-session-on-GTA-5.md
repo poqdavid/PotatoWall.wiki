@@ -1,3 +1,4 @@
+### Start
 ![](https://raw.githubusercontent.com/poqdavid/PotatoWall/master/Screenshots/PotatoWall_1.png)
 
 1. **Enable the application by pressing the button on the top left**
