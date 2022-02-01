@@ -1,0 +1,5 @@
+### Portable
+
+### WinGet
+
+### MSI installer
