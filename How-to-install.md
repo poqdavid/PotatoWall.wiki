@@ -7,8 +7,8 @@
 
 ### WinGet
 
-Make sure you have WinGet installed from https://www.microsoft.com/en-us/p/app-installer/9nblggh4nns1
-The open PowerShell or CMD and run `winget install --id POQDavid.PotatoWall` or `winget install PotatoWall`
+1. Make sure you have WinGet installed from https://www.microsoft.com/en-us/p/app-installer/9nblggh4nns1
+2. The open PowerShell or CMD and run `winget install --id POQDavid.PotatoWall` or `winget install PotatoWall`
 
 ### MSI installer
 
